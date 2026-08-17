@@ -53,7 +53,7 @@ def chat():
           hd.set(f"DeepSeek:{ans}\n\n\n")
           root.after(0,word)
         except Exception as e:
-          messagebox.showerror("ERROR",f"错误:{e}")
+          messagebox.showerror("ERROR",f"error:{e}")
   st = threading.Thread(target=cchat)
   st.start()
 
